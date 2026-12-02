@@ -6,19 +6,19 @@
 
 ## Что здесь лежит
 
-`RPVL4.5.5.zip` — тот самый пак, который сервер объявляет в `server.properties`. Внутри он
+`RPVL4.5.7.zip` — тот самый пак, который сервер объявляет в `server.properties`. Внутри он
 называется `scikinstruments-pack.zip`; имя файла в релизе версионное, чтобы разные сборки нельзя
 было перепутать.
 
 Содержимое: приборы мода, а также ресурсы `KSEPSP`, `DINOBRIKS RUM` и `VLP`, слитые в один пак.
-`pack_format` 69, 4 177 записей.
+`pack_format` 69, 4 247 записей. `RPVL4.5.5.zip` оставлен как предыдущая опубликованная сборка.
 
 ## Как этим пользуются
 
 Сервер объявляет прямую ссылку на ассет релиза:
 
 ```
-resource-pack=https://github.com/DoctorSov/scientific-instruments-pack/releases/download/v4.5.5/RPVL4.5.5.zip
+resource-pack=https://github.com/DoctorSov/scientific-instruments-pack/releases/download/v4.5.7/RPVL4.5.7.zip
 resource-pack-sha1=<sha1 файла>
 ```
 
