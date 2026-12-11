@@ -6,19 +6,21 @@
 
 ## Что здесь лежит
 
-`RPVL4.5.8.zip` — тот самый пак, который сервер объявляет в `server.properties`. Внутри он
+`RPVL4.5.9.zip` — тот самый пак, который сервер объявляет в `server.properties`. Внутри он
 называется `scikinstruments-pack.zip`; имя файла в релизе версионное, чтобы разные сборки нельзя
 было перепутать.
 
 Содержимое: приборы мода, а также ресурсы `KSEPSP`, `DINOBRIKS RUM` и `VLP`, слитые в один пак.
-`pack_format` 69, 4 248 записей. `RPVL4.5.5.zip` и `RPVL4.5.7.zip` оставлены как предыдущие опубликованные сборки.
+`pack_format` 69, 4 256 записей. В этой сборке тележки CustomTrains раздвинуты до колеи ровно 2 блока,
+а для всех семи типов вагонов добавлены отдельные звуки. `RPVL4.5.5.zip`, `RPVL4.5.7.zip` и `RPVL4.5.8.zip`
+оставлены как предыдущие опубликованные сборки.
 
 ## Как этим пользуются
 
 Сервер объявляет прямую ссылку на ассет релиза:
 
 ```
-resource-pack=https://github.com/DoctorSov/scientific-instruments-pack/releases/download/v4.5.8/RPVL4.5.8.zip
+resource-pack=https://github.com/DoctorSov/scientific-instruments-pack/releases/download/v4.5.9/RPVL4.5.9.zip
 resource-pack-sha1=<sha1 файла>
 ```
 
