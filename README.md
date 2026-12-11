@@ -6,7 +6,7 @@
 
 ## Что здесь лежит
 
-`RPVL4.5.10.zip` — тот самый пак, который сервер объявляет в `server.properties`. Внутри он
+`RPVL4.5.11.zip` — тот самый пак, который сервер объявляет в `server.properties`. Внутри он
 называется `scikinstruments-pack.zip`; имя файла в релизе версионное, чтобы разные сборки нельзя
 было перепутать.
 
@@ -20,7 +20,7 @@
 Сервер объявляет прямую ссылку на ассет релиза:
 
 ```
-resource-pack=https://github.com/DoctorSov/scientific-instruments-pack/releases/download/v4.5.10/RPVL4.5.10.zip
+resource-pack=https://github.com/DoctorSov/scientific-instruments-pack/releases/download/v4.5.11/RPVL4.5.11.zip
 resource-pack-sha1=<sha1 файла>
 ```
 
